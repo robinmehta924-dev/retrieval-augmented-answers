@@ -1,0 +1,5 @@
+Data Science is an interdisciplinary field that uses data, statistics, programming, and domain knowledge to find useful patterns and support decision-making.
+
+Data analysis is the process of inspecting, cleaning, transforming, and interpreting data to discover useful information.
+
+Machine learning is a part of artificial intelligence that allows computer systems to learn patterns from data and make predictions or decisions.
